@@ -24,6 +24,16 @@ jobs:
       shell: bash
       run: bash scripts/check_i18n.sh
 
+    - name: Verificar sintaxis JavaScript (ES modules)
+      if: matrix.os == 'ubuntu-latest'
+      uses: actions/setup-node@v4
+      with:
+        node-version: 22
+
+    - name: Validar módulos JavaScript
+      if: matrix.os == 'ubuntu-latest'
+      run: bash scripts/check_js_syntax.sh
+
     # 1. Instalar dependencias según el sistema operativo
     - name: Instalar WebP en Linux
       if: matrix.os == 'ubuntu-latest'

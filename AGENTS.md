@@ -25,6 +25,7 @@ Launches the web UI at `http://localhost:8080` (auto‑opens browser, picks firs
 ```bash
 scripts/smoke.sh            # arranca el binario y valida todos los endpoints
 scripts/check_i18n.sh       # comprueba que toda clave t("...") exista en ES y EN
+bash scripts/check_js_syntax.sh # analiza la sintaxis de todos los módulos del frontend
 ```
 
 - `smoke.sh [bin] [puerto_base]` (defaults `build/AssetShrink`, `8090`); on macOS auto‑resolves the `.app` binary and on Windows `build/Release/AssetShrink.exe`.
